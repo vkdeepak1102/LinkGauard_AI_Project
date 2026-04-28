@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+linkguard_env/
+.env
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Database
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and Models
+dataset/
+ml_models/*.joblib
+
+# Debug/temp output
+*.txt
+!requirements.txt
+
+# One-off scripts (keep train_models.py)
+scripts/diagnose_dataset.py
+scripts/patch_metrics.py
+scripts/verify_fix.py
+scripts/check_models.py
+scripts/verify_chatbot_detailed.py

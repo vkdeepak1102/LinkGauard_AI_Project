@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-primary: #1a1a1a;
+    --color-secondary: #6b7280;
+  }
+  
+  body {
+    @apply bg-white dark:bg-gray-950 text-[#1a1a1a] dark:text-white antialiased;
+  }
+
+  * {
+    font-family: 'Outfit', sans-serif;
+    @apply border-gray-200 dark:border-gray-800;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .text-primary {
+    @apply text-[#1a1a1a] dark:text-white;
+  }
+  
+  .text-secondary {
+    @apply text-gray-500 dark:text-gray-400;
+  }
+
+  .bg-card {
+    @apply bg-white dark:bg-gray-900;
+  }
+
+  .border-card {
+    @apply border border-gray-200 dark:border-gray-800;
+  }
+}
